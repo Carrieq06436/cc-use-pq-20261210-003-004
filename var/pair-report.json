@@ -1,0 +1,306 @@
+{
+  "scenario": "pair-120-mobile",
+  "chromium": "141.0.7390.37",
+  "device": {
+    "width": 390,
+    "height": 844,
+    "latencyMs": 45,
+    "downloadBps": 700000,
+    "uploadBps": 300000,
+    "cpuRate": 3,
+    "cacheDisabled": true
+  },
+  "origin": "http://127.0.0.1:44927",
+  "displacement": {
+    "open": {
+      "scrollY": 0,
+      "viewportH": 844,
+      "rowTop": 973,
+      "rowBottom": 1677,
+      "activeId": "",
+      "activeRow": null,
+      "fits": true
+    },
+    "localeEn": {
+      "scrollY": 0,
+      "viewportH": 844,
+      "rowTop": 6208,
+      "rowBottom": 6538,
+      "activeId": "",
+      "activeRow": null,
+      "fits": true
+    },
+    "evidence": {
+      "scrollY": 0,
+      "viewportH": 844,
+      "rowTop": 92,
+      "rowBottom": 2185,
+      "activeId": "",
+      "activeRow": null,
+      "fits": true
+    },
+    "returned": {
+      "scrollY": 903,
+      "viewportH": 844,
+      "rowTop": 70,
+      "rowBottom": 774,
+      "activeId": "row-brook",
+      "activeRow": "brook",
+      "fits": true
+    }
+  },
+  "budget": {
+    "transfer": 8621,
+    "encoded": 7721,
+    "now": 363,
+    "rows": [
+      {
+        "path": "/chunks/entrance-26acc5e0.js",
+        "transfer": 2068,
+        "encoded": 1768,
+        "responseEnd": 116,
+        "duration": 54
+      },
+      {
+        "path": "/chunks/difference-067cd07a.js",
+        "transfer": 4929,
+        "encoded": 4629,
+        "responseEnd": 188,
+        "duration": 56
+      },
+      {
+        "path": "/api/compare",
+        "transfer": 1624,
+        "encoded": 1324,
+        "responseEnd": 240,
+        "duration": 50
+      }
+    ]
+  },
+  "statesEn": {
+    "brook": [
+      {
+        "side": "before",
+        "status": "not-issued",
+        "text": "展本 1\n\n本版这次未发行English版本\n\n该版发行语言：简体中文；格位仍可核对，不以其他展本的文字补位。"
+      },
+      {
+        "side": "after",
+        "status": "available",
+        "text": "展本 2\n\nBrook bends\n\nBrook bends moved from the left wall\n\nto the right booth; this English\n\nlabel is deliberately longer."
+      }
+    ],
+    "cloud": [
+      {
+        "side": "before",
+        "status": "not-issued",
+        "text": "展本 1\n\n本版这次未发行English版本\n\n该版发行语言：简体中文；格位仍可核对，不以其他展本的文字补位。"
+      },
+      {
+        "side": "after",
+        "status": "absent",
+        "text": "展本 2\n\n这件展品在该版中原本不存在\n\n没有属于这一册的展签或格位记录。"
+      }
+    ],
+    "granary": [
+      {
+        "side": "before",
+        "status": "not-issued",
+        "text": "展本 1\n\n本版这次未发行English版本\n\n该版发行语言：简体中文；格位仍可核对，不以其他展本的文字补位。"
+      },
+      {
+        "side": "after",
+        "status": "absent",
+        "text": "展本 2\n\n这件展品在该版中原本不存在\n\n没有属于这一册的展签或格位记录。"
+      }
+    ],
+    "lantern": [
+      {
+        "side": "before",
+        "status": "absent",
+        "text": "展本 1\n\n这件展品在该版中原本不存在\n\n没有属于这一册的展签或格位记录。"
+      },
+      {
+        "side": "after",
+        "status": "available",
+        "text": "展本 2\n\nLantern squares\n\nLantern squares added"
+      }
+    ]
+  },
+  "publishedDuringTour": {
+    "number": 121,
+    "title": "新刊补项·PIN121MARKER"
+  },
+  "listSelection": {
+    "before": "1",
+    "after": "2",
+    "optionCount": 121
+  },
+  "evidence": {
+    "pair": {
+      "evidence": "brook",
+      "before": "1",
+      "after": "2"
+    },
+    "sides": [
+      {
+        "side": "before",
+        "status": "available",
+        "edition": "1",
+        "canvasPixels": [
+          8562,
+          8562
+        ],
+        "text": "原对照侧（起始展本）\n\n展本 1 · 纹样巡展·旧册 第一辑\n\n2026-01-05 09:00 UTC · 草案修订 6 · 发行语言 zh\n\nbr\n\n格位 2,2 · 占地 2×4 格 · 方向 0°\n\n灯光 柔和保护光 · 照度 64/95 lx\n\n画面 细节 · 色阶对比 7.83\n\n中文 · 回水纹\n\n回水纹：迁展争议所指的旧展位，展签较\n\n长，记录第一册格位与绕石走向。\n\nEnglish label\n\n该展本这次未发行English版本，无法核对这一语言的展签。\n\ndigest c4d2748390b70e071f44e18649896533816648bc5009d9a9149f2c165aec57fc"
+      },
+      {
+        "side": "after",
+        "status": "available",
+        "edition": "2",
+        "canvasPixels": [
+          8562,
+          8562
+        ],
+        "text": "对照侧（目标展本）\n\n展本 2 · 纹样巡展·迁展册 第二辑\n\n2026-01-08 09:00 UTC · 草案修订 16 · 发行语言 zh / en\n\nbr\n\n格位 7,2 · 占地 2×5 格 · 方向 0°\n\n灯光 柔和保护光 · 照度 64/95 lx\n\n画面 细节 · 色阶对比 7.83\n\n中文 · 回水纹\n\n回水纹新位\n\nEnglish · Brook bends\n\nBrook bends moved from the left wall\n\nto the right booth; this English\n\nlabel is deliberately longer.\n\ndigest 6503ae83568fb4b651ba9c4d767420eb3a2ea340670431658e44bb184755614e"
+      }
+    ],
+    "hasOldLongZh": true,
+    "hasNewLongEn": true,
+    "hasNewMarker": false
+  },
+  "returnUrl": "http://127.0.0.1:44927/?view=difference&before=1&after=2&locale=en&locate=brook",
+  "requests": [
+    "/api/compare?before=1&after=2",
+    "/api/editions",
+    "/api/evidence?before=1&after=2&id=brook"
+  ],
+  "cls": {
+    "cumulative": 0,
+    "cumulativeNoInput": 0,
+    "aggregateSession": 0,
+    "entries": []
+  },
+  "waterfall": {
+    "marks": [
+      {
+        "name": "open-ready",
+        "time": 360.7999999821186
+      },
+      {
+        "name": "locale-en",
+        "time": 422
+      },
+      {
+        "name": "list-loaded",
+        "time": 587.0999999940395
+      },
+      {
+        "name": "evidence-ready",
+        "time": 840.0999999940395
+      },
+      {
+        "name": "return-ready",
+        "time": 944.1999999880791
+      }
+    ],
+    "resources": [
+      {
+        "phase": "open",
+        "kind": "css",
+        "path": "/station.css",
+        "start": 62,
+        "end": 114,
+        "duration": 53,
+        "transfer": 2633,
+        "encoded": 2333
+      },
+      {
+        "phase": "open",
+        "kind": "script",
+        "path": "/chunks/entrance-26acc5e0.js",
+        "start": 62,
+        "end": 116,
+        "duration": 54,
+        "transfer": 2068,
+        "encoded": 1768
+      },
+      {
+        "phase": "open",
+        "kind": "script",
+        "path": "/chunks/difference-067cd07a.js",
+        "start": 132,
+        "end": 188,
+        "duration": 56,
+        "transfer": 4929,
+        "encoded": 4629
+      },
+      {
+        "phase": "open",
+        "kind": "other",
+        "path": "/favicon.ico",
+        "start": 134,
+        "end": 183,
+        "duration": 49,
+        "transfer": 343,
+        "encoded": 43
+      },
+      {
+        "phase": "open",
+        "kind": "api",
+        "path": "/api/compare?before=1&after=2",
+        "start": 191,
+        "end": 240,
+        "duration": 50,
+        "transfer": 1624,
+        "encoded": 1324
+      },
+      {
+        "phase": "locale-en",
+        "kind": "api",
+        "path": "/api/editions",
+        "start": 486,
+        "end": 542,
+        "duration": 56,
+        "transfer": 5560,
+        "encoded": 5260
+      },
+      {
+        "phase": "list-loaded",
+        "kind": "script",
+        "path": "/chunks/evidence-02399278.js",
+        "start": 634,
+        "end": 686,
+        "duration": 51,
+        "transfer": 2266,
+        "encoded": 1966
+      },
+      {
+        "phase": "list-loaded",
+        "kind": "script",
+        "path": "/chunks/raster-a7d13850.js",
+        "start": 687,
+        "end": 738,
+        "duration": 51,
+        "transfer": 1769,
+        "encoded": 1469
+      },
+      {
+        "phase": "list-loaded",
+        "kind": "api",
+        "path": "/api/evidence?before=1&after=2&id=brook",
+        "start": 740,
+        "end": 789,
+        "duration": 50,
+        "transfer": 954,
+        "encoded": 654
+      }
+    ]
+  },
+  "retry": {
+    "compareUrls": [
+      "/api/compare?before=1&after=2",
+      "/api/compare?before=1&after=2"
+    ],
+    "ok": true
+  }
+}

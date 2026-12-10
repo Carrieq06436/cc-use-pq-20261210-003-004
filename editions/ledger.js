@@ -150,6 +150,7 @@ export function openLedger(path, clock = () => new Date()) {
     draft: () => inspect(get()),
     save, publish,
     editions: () => listing.all().map(row => receipt(persistedEdition(row))),
+    read,
     visit: (number, locale) => publicEdition(read(number), locale),
     close: () => db.close(),
   };

@@ -8,7 +8,9 @@
     "start": "node server.js",
     "build": "node measure/bundles.js",
     "test": "node --test tests/*.test.js",
-    "acceptance": "node measure/compare.js"
+    "acceptance": "node measure/compare.js",
+    "seed": "node measure/seed.js",
+    "pair": "node measure/pair-tour.js"
   },
   "dependencies": { "playwright-core": "1.56.0", "rollup": "3.29.5" }
 }

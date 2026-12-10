@@ -14,7 +14,7 @@ test('真实构建把按需模块登记到内容指纹产物，单包只提供�
   const found = split.assets.find(asset => asset.entry);
   const fallback = single.assets[0];
   assert.equal(single.assets.length, 1);
-  assert.equal(found.dynamicImports.length, 5);
+  assert.equal(found.dynamicImports.length, 6);
   assert.equal(fallback.dynamicImports.length, 0);
   assert.ok(found.bytes < fallback.bytes);
   assert.ok(found.brotliBytes < fallback.brotliBytes);

@@ -6,6 +6,7 @@ const areas = {
   editions: () => import('./shelf.js'),
   visit: () => import('./visit.js'),
   difference: () => import('./difference.js'),
+  evidence: () => import('./evidence.js'),
 };
 const main = document.querySelector('#main');
 const status = document.querySelector('#status');
